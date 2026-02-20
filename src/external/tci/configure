@@ -14793,8 +14793,8 @@ if { { eval echo "\"\$as_me\":${as_lineno-$LINENO}: \"$ac_compile\""; } >&5
     -L* | -R* | -l*)
        # Some compilers place space between "-{L,R}" and the path.
        # Remove the space.
-       if test x-L = "$p" ||
-          test x-R = "$p"; then
+       if test x"$p" = x-L ||
+          test x"$p" = x-R; then
 	 prev=$p
 	 continue
        fi
